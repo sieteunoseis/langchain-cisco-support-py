@@ -177,6 +177,44 @@ Or with Poetry:
 poetry run python main.py
 ```
 
+## Examples
+
+We provide comprehensive examples demonstrating various LangChain patterns and use cases. See the [examples/](examples/) directory for detailed implementations.
+
+### Quick Start Examples
+
+1. **[Interactive Chat Bot](examples/interactive_chat.py)** - Conversational interface with memory
+   ```bash
+   python examples/interactive_chat.py
+   ```
+
+2. **[CLI Tool](examples/cli_tool.py)** - Command-line queries and scripting
+   ```bash
+   python examples/cli_tool.py "Find critical bugs in IOS-XE"
+   ```
+
+3. **[Streaming Responses](examples/streaming_example.py)** - Real-time token-by-token output
+   ```bash
+   python examples/streaming_example.py
+   ```
+
+4. **[Batch Processing](examples/batch_processing.py)** - Concurrent query execution
+   ```bash
+   python examples/batch_processing.py
+   ```
+
+5. **[Custom Prompts](examples/custom_prompts.py)** - Role-based AI personas
+   ```bash
+   python examples/custom_prompts.py
+   ```
+
+6. **[Robust Queries](examples/robust_queries.py)** - Production-ready error handling
+   ```bash
+   python examples/robust_queries.py
+   ```
+
+See the [examples README](examples/README.md) for detailed documentation on each example.
+
 ## Example Queries
 
 The agent can handle natural language queries about Cisco products and support information:
@@ -269,12 +307,20 @@ The application follows a three-layer architecture:
 
 ```
 .
-├── main.py              # Main agent implementation
-├── requirements.txt     # Python dependencies
-├── pyproject.toml       # Poetry configuration
-├── .env                 # Environment variables (not committed)
-├── .gitignore          # Git ignore rules
-└── README.md           # This file
+├── main.py                    # Main agent implementation
+├── requirements.txt           # Python dependencies
+├── pyproject.toml            # Poetry configuration
+├── .env                      # Environment variables (not committed)
+├── .gitignore               # Git ignore rules
+├── README.md                # This file
+└── examples/                # Example implementations
+    ├── README.md            # Examples documentation
+    ├── interactive_chat.py  # Interactive chat bot
+    ├── streaming_example.py # Streaming responses
+    ├── batch_processing.py  # Batch query processing
+    ├── custom_prompts.py    # Custom prompt templates
+    ├── robust_queries.py    # Error handling & retry logic
+    └── cli_tool.py          # Command-line tool
 ```
 
 ## Key Functions
